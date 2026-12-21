@@ -5,6 +5,8 @@ Lightweight self-hosted dashboard for SABnzbd and qBittorrent, written in Rust.
 The documentation lives in the repository, next to the code it describes, so that each change updates both. This
 wiki is the way in: every page below opens the current version on `main`.
 
+![Oxydeck between the browser and the SABnzbd and qBittorrent instances, with its database and its secret key](https://raw.githubusercontent.com/l0rd-be/Oxydeck/main/docs/architecture.drawio.png)
+
 ## Install and run
 
 | Page | Contents |
